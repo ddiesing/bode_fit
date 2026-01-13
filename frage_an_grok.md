@@ -19,7 +19,9 @@ Die Admittanz $Y$ (komplexe Leitfähigkeit) der Parallelschaltung aus $R_T$ und 
 - Admittanz von $C_{dl}$: $Y_{C_{dl}} = j \omega C_{dl}$ (da die Impedanz eines Kondensators $Z_C = \frac{1}{j \omega C}$, also Admittanz $Y_C = j \omega C$)
 
 Gesamt:  
-$$Y_{parallel} = \frac{1}{R_T} + j \omega C_{dl}$$
+
+
+$$ Y_{parallel} = \frac{1}{R_T} + j \omega C_{dl} $$
 
 ### Schritt 2: Impedanz der Parallelschaltung
 Die Impedanz $Z_{parallel}$ ist der Kehrwert der Admittanz:
