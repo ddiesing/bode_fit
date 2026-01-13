@@ -66,17 +66,17 @@ Falls du das mit spezifischen Werten ausrechnen oder erweitern möchtest (z. B. 
 Der exakte Phasenwinkel der Gesamtimpedanz ist:
 
 $$
-\varphi(\omega) = \arctan\left( \frac{ \operatorname{Im}(Z) }{ \operatorname{Re}(Z) } \right)
+\varphi(\omega) = \arctan\left( \frac{ \mathrm{Im}(Z) }{ \mathrm{Re}(Z) } \right)
 $$
 
 mit
 
 $$
-\operatorname{Re}(Z) = R_{el} + \frac{R_T}{1 + (\omega R_T C_{dl})^2}
+\mathrm{Re}(Z) = R_{el} + \frac{R_T}{1 + (\omega R_T C_{dl})^2}
 $$
 
 $$
-\operatorname{Im}(Z) = -\frac{\omega R_T^2 C_{dl}}{1 + (\omega R_T C_{dl})^2}
+\mathrm{Im}(Z) = -\frac{\omega R_T^2 C_{dl}}{1 + (\omega R_T C_{dl})^2}
 $$
 
 Also vollständig:
